@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "componentId": 1,
+    "projectId": "P001",
+    "connectionDate": "2024-03-15T10:30:00",
+    "current": 0.02,
+    "isActive": true,
+    "power": 0.5,
+    "connectedPins": [1, 2, 3]
+  },
+  {
+    "id": 2,
+    "componentId": 2,
+    "projectId": "P002",
+    "connectionDate": "2024-03-16T14:15:00",
+    "current": 0.05,
+    "isActive": false,
+    "power": 0.25,
+    "connectedPins": [7, 8, 9, 10]
+  },
+  {
+    "id": 3,
+    "componentId": 3,
+    "projectId": "P001",
+    "connectionDate": "2024-03-17T09:45:00",
+    "current": 0.1,
+    "isActive": true,
+    "power": 2.5,
+    "connectedPins": [4, 5]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "lr9red",
+  "version": "1.0.0",
+  "description": "веб-фреймворк для системы управления электротехническим оборудованием",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["framework", "nodejs", "electrotechnics", "electronics"],
+  "author": "namenamename",
+  "license": "MIT"
+}

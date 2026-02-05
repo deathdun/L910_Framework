@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Резистор 10 кОм",
+    "type": "пассивный",
+    "specifications": ["10 кОм", "0.25 Вт", "5%"],
+    "voltage": 250,
+    "isAnalog": true,
+    "manufactureDate": "2023-05-15",
+    "price": 2.5
+  },
+  {
+    "id": 2,
+    "name": "Микроконтроллер ATmega328",
+    "type": "активный",
+    "specifications": ["8-bit", "32KB Flash", "2KB RAM", "16 MHz"],
+    "voltage": 5,
+    "isAnalog": false,
+    "manufactureDate": "2024-01-10",
+    "price": 120.0
+  },
+  {
+    "id": 3,
+    "name": "Конденсатор электролитический",
+    "type": "пассивный",
+    "specifications": ["1000 мкФ", "25 В", "85°C"],
+    "voltage": 25,
+    "isAnalog": true,
+    "manufactureDate": "2023-11-30",
+    "price": 8.7
+  }
+]
